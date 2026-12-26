@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="wtcheck banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#13203d"/>
+      <stop offset="100%" stop-color="#1d3b6e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5b942"/>
+      <stop offset="100%" stop-color="#ff6f91"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6ea8fe" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6ea8fe" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <circle cx="1010" cy="50" r="190" fill="url(#glow)"/>
+  <circle cx="120" cy="240" r="120" fill="url(#glow)"/>
+  <g opacity="0.16" fill="none" stroke="#9ec1ff" stroke-width="1.5">
+    <path d="M760 190 L860 120 L980 160 L1080 70"/>
+    <circle cx="860" cy="120" r="6" fill="#f5b942" stroke="none"/>
+    <circle cx="980" cy="160" r="6" fill="#ff6f91" stroke="none"/>
+    <circle cx="1080" cy="70" r="6" fill="#9ec1ff" stroke="none"/>
+    <path d="M820 230 L930 210 L1010 235 L1120 200"/>
+  </g>
+  <rect x="64" y="58" width="72" height="8" rx="4" fill="url(#accent)"/>
+  <text x="64" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="78" font-weight="700" fill="#ffffff" letter-spacing="-1">wtcheck</text>
+  <text x="66" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#c7d6f5">wtcheck is a zero-dependency Python CLI that copies</text>
+  <text x="66" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#c7d6f5">git-ignored files you need in a linked git worktree (.env,…</text>
+  <text x="1136" y="232" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#8fa6cf">by llnzfr · 7owy.fun · MIT</text>
+</svg>
